@@ -8,7 +8,6 @@ This is a simple Rock Paper Scissors game implemented in HTML, CSS, and JavaScri
 - [Installation](#installation)
 - [Usage](#usage)
 - [Contributing](#contributing)
-- [License](#license)
 - [About](#about)
 
 ## Features
@@ -25,18 +24,18 @@ This is a simple Rock Paper Scissors game implemented in HTML, CSS, and JavaScri
 1. Clone the repository:
 
    ```shell
-   git clone https://github.com/ramez08/rock-paper-scissors.git
+   git clone https://github.com/Ramez-Ibrahim/Rock-Paper-Scissors.git
    ```
 
 2. Navigate to the project directory:
 
    ```shell
-   cd rock-paper-scissors
+   cd Rock-Paper-Scissors
    ```
 
 ## Usage
 
-1. Open the `index.html` file in a web browser.
+1. Open [index.html](index.html) for the original game or [V2/index.html](V2/index.html) for V2.
 2. Click on one of the selection buttons (rock, paper, or scissors).
 3. The computer will make its selection.
 4. The result of the round will be displayed, and the scores will be updated.
@@ -45,13 +44,9 @@ This is a simple Rock Paper Scissors game implemented in HTML, CSS, and JavaScri
 
 ## Contributing
 
-Contributions are welcome! If you have any suggestions, bug reports, or feature requests, please open an issue on the [GitHub repository](https://github.com/your-username/rock-paper-scissors).
+Contributions are welcome! If you have any suggestions, bug reports, or feature requests, please open an issue on the [GitHub repository](https://github.com/Ramez-Ibrahim/Rock-Paper-Scissors).
 
 If you would like to contribute code to the project, you can fork the repository, make your changes, and submit a pull request.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
 
 ## About
 
